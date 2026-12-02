@@ -81,6 +81,13 @@ window.PorfolioConfig = {
         "A course and a 427-page book for developers on building AI agents by writing the loop yourself, then adding tools, memory, retrieval, evals, security and a shipped capstone. Examples use the Claude API in Python. Early access at $29; chapters 00\u201302 are free to read.",
     },
     {
+      name: "Kotlin Multiplatform: from zero to production",
+      type: "Course",
+      link: "https://8954369651852.gumroad.com/l/bvawll/KMPLAUNCH",
+      description:
+        "A course for Android developers on taking one Kotlin code base to a real Android app and a real iOS app, then shipping both and keeping them healthy. You build Peek, a Hacker News reader for Android, iOS and desktop, with a tested solution for every module. 18 modules and 4 appendices as a 263-page PDF, an EPUB and an offline web version, with deep chapters on Swift interop, releasing to both stores and production habits. Launch price $59 instead of $79 for the first 100 buyers, with code KMPLAUNCH applied automatically.",
+    },
+    {
       name: "Anywhere Roles",
       ownBackend: true,
       link: "https://anywhereroles.com",
@@ -95,7 +102,7 @@ window.PorfolioConfig = {
       type: "Android & Windows",
       link: "https://quickspan.app",
       description:
-        "A private calendar for Android phones, foldables and tablets that you type or speak into: write \u201cGym every Mon and Thu at 7pm\u201d and it becomes an event. It shows the Google, Exchange and other calendars already on your phone, with labels, saved views and up to five reminders per event. Place suggestions for an event\u2019s location come from your own places, plus your phone\u2019s place search if you turn it on. Typed quick add, no account, no ads, no tracking, crash reports only if you say yes, and a one-time Pro purchase. Version 0.5.3 is live on Google Play. The Windows app (Compose Multiplatform, on the Microsoft Store) brings the same quick add to the PC: a global hotkey (Ctrl+Shift+Space) adds an event from any app (five free, then part of Pro), it syncs Google, Microsoft 365 / Outlook.com, iCloud and CalDAV calendars, and Pro is a one-time licence key sold on quickspan.app, not in the Store.",
+        "A private calendar for Android phones, foldables and tablets that you type or speak into: write \u201cGym every Mon and Thu at 7pm\u201d and it becomes an event. It shows the Google, Exchange and other calendars already on your phone, with labels, saved views and up to five reminders per event. Place suggestions for an event\u2019s location come from your own places, plus your phone\u2019s place search if you turn it on. Typed quick add, no account, no ads, no tracking, crash reports only if you say yes, and a one-time Pro purchase. Version 0.5.4 is live on Google Play. The Windows app (Compose Multiplatform, on the Microsoft Store) brings the same quick add to the PC: a global hotkey (Ctrl+Shift+Space) adds an event from any app (five free, then part of Pro), it syncs Google, Microsoft 365 / Outlook.com, iCloud and CalDAV calendars, and Pro is a one-time licence key sold on quickspan.app, not in the Store.",
     },
     {
       name: "WOD Tracker",
