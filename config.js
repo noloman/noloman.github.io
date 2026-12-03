@@ -98,7 +98,7 @@ window.PorfolioConfig = {
       name: "Quickspan",
       image: "quickspan/shot-quick-add.webp",
       imageAlt: "Quickspan quick add turning \u201cGym every Mon and Thu at 7pm\u201d into a repeating event",
-      summary: "A private calendar for Android and Windows that you type into (or speak, on Android), beside your Google and Outlook calendars (and iCloud on Windows). No account, no ads, no tracking.",
+      summary: "A private calendar for Android and Windows that you type into (or speak, on Android), beside your Google and Outlook calendars (and iCloud on Windows). No account, no ads, no tracking. Live: Android 0.5.4, Windows 1.0.4.",
       type: "Android & Windows",
       link: "https://quickspan.app",
       description:
