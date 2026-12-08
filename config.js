@@ -83,7 +83,7 @@ window.PorfolioConfig = {
     {
       name: "Kotlin Multiplatform: from zero to production",
       type: "Course",
-      link: "https://8954369651852.gumroad.com/l/bvawll/KMPLAUNCH",
+      link: "https://manulorenzo.gumroad.com/l/bvawll/KMPLAUNCH",
       description:
         "A course for Android developers on taking one Kotlin code base to a real Android app and a real iOS app, then shipping both and keeping them healthy. You build Peek, a Hacker News reader for Android, iOS and desktop, with a tested solution for every module. 18 modules and 4 appendices as a 269-page PDF, an EPUB and an offline web version, with deep chapters on Swift interop, releasing to both stores and production habits. Launch price $29 instead of $39 for the first 100 buyers until 31 January, with code KMPLAUNCH applied automatically.",
     },
